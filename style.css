@@ -15,4 +15,6 @@ p, li { color: #e6dcc8; }
 a { color: var(--gold); }
 .contact { font-size: 17px; }
 .muted { color: var(--muted); font-size: 13px; }
+.life-sources { list-style: none; padding: 0; overflow-wrap: anywhere; }
+.life-sources li + li { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
 hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
